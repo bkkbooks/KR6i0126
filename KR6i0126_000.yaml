@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0126/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說大迦葉本經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0496.xml
+    old_id: T14n0496
+hash: sha256:e0de2035efb9a55b4b509ceaf151c1ace9090c9cd05e2fadf07cd7a9275b214c
